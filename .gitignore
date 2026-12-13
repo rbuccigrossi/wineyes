@@ -1,0 +1,12 @@
+# Modern build outputs
+bin/
+obj/
+dist/
+Debug/
+Release/
+*.pdb
+*.ilk
+
+# Visual Studio per-user files
+*.user
+*.suo
